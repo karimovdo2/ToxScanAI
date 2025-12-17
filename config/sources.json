@@ -1,0 +1,52 @@
+{
+  "ruPrimary": [
+    {
+      "name": "РПОХВ онлайн",
+      "url": "https://www.rpohv.ru/online/",
+      "description": "Федеральный регистр потенциально опасных химических и биологических веществ"
+    },
+    {
+      "name": "Роспотребнадзор документы",
+      "url": "https://rospotrebnadzor.ru/documents/",
+      "description": "Документы и справочники Роспотребнадзора"
+    },
+    {
+      "name": "publication.pravo.gov.ru",
+      "url": "https://publication.pravo.gov.ru/",
+      "description": "Официальное опубликование правовых актов РФ"
+    },
+    {
+      "name": "pravo.gov.ru",
+      "url": "https://pravo.gov.ru/",
+      "description": "Официальный портал правовой информации"
+    }
+  ],
+  "ruSecondary": [
+    {
+      "name": "docs.cntd.ru",
+      "url": "https://docs.cntd.ru",
+      "description": "Вторичный источник нормативных документов"
+    }
+  ],
+  "international": [
+    {
+      "name": "PubChem",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/",
+      "description": "PubChem PUG REST API"
+    }
+  ],
+  "baseRegulations": [
+    {
+      "code": "ГН 2.2.5.3532-18",
+      "title": "Предельно допустимые концентрации вредных веществ в воздухе рабочей зоны",
+      "url": "https://publication.pravo.gov.ru/Document/View/0001201806120032",
+      "notes": "Официальная публикация, ссылка на документ/постановление"
+    },
+    {
+      "code": "ГН 2.2.5.2308-07",
+      "title": "Ориентировочные безопасные уровни воздействия (ОБУВ)",
+      "url": "https://pravo.gov.ru/proxy/ips/?docbody=&nd=902111868",
+      "notes": "Карточка акта на pravo.gov.ru"
+    }
+  ]
+}
